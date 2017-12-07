@@ -1,4 +1,4 @@
-#Tetris leikur
+**Tetris leikur**
 
 <br>Nýtti canvas og multidimension array í geymslu fyrir kubbanna í leiknum
 <br>Nýtti mér audio api til að sækja og nýta tónlist í spilamenskunni
