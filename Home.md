@@ -15,3 +15,4 @@
 
 --Það sem mig langar að bæta við--
 <br>Animations fyrir takka og rowClear fallið
+<br>Level system sem gerir leikinn erfiðari og fljótari eftir því sem líður á leiknum
